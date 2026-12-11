@@ -318,7 +318,7 @@
     <!-- Quick Local Customizer -->
     <section class="edit-box">
       <h2>Quick Details Editor</h2>
-      <p class="note">Yahan se aap apne browser mein naam, Google Drive APK link, logo.png aur shot1.jpg se shot7.jpg tak names/URLs check kar sakte hain.</p>
+      <p class="note">Yahan se aap apne browser mein naam, Google Drive APK link, logo.png aur screenshots ke names/URLs check kar sakte hain.</p>
       <div class="form-grid" id="editorInputs"></div>
       <button type="button" class="btn-save" id="saveBtn">Save &amp; Apply Changes</button>
       <p class="note">Note: Ye counter aur edit sirf is browser/device tak mehdood hain. Har visitor ke asli views count karne ke liye backend/analytics service jorni hogi.</p>
@@ -327,9 +327,9 @@
 
   <script>
     const STORAGE_KEYS = {
-      views: "sa_converter_views_v2",
-      downloads: "sa_converter_downloads_v2",
-      config: "sa_converter_config_v2"
+      views: "sa_converter_views_v3",
+      downloads: "sa_converter_downloads_v3",
+      config: "sa_converter_config_v3"
     };
 
     const defaultConfig = {
@@ -338,13 +338,13 @@
       downloadUrl: "https://drive.google.com",
       logoUrl: "logo.png",
       shots: [
-        "shot1.jpg",
-        "shot2.jpg",
-        "shot3.jpg",
+        "short1.jpg",
+        "short2.jpg",
+        "short3.jpg",
         "shot4.jpg",
-        "shot5.jpg",
-        "shot6.jpg",
-        "shot7.jpg"
+        "short5.jpg",
+        "short6.jpg",
+        "short7.jpg"
       ]
     };
 
@@ -361,12 +361,13 @@
       `;
 
       for (let i = 1; i <= 7; i++) {
+        const fileHint = defaultConfig.shots[i - 1];
         const card = document.createElement("div");
         card.className = "shot-card";
         card.id = `shotCard${i}`;
         card.innerHTML = `
           <img id="shotImg${i}" alt="Screenshot ${i}" />
-          <div class="shot-placeholder">Screenshot ${i} Preview<br />(shot${i}.jpg)</div>
+          <div class="shot-placeholder">Screenshot ${i} Preview<br />(${fileHint})</div>
           <div class="shot-caption">Screenshot ${i}</div>
         `;
         shotsGrid.appendChild(card);
@@ -374,7 +375,7 @@
         const input = document.createElement("input");
         input.type = "text";
         input.id = `inputShot${i}`;
-        input.placeholder = `Screenshot ${i} filename or URL (e.g. shot${i}.jpg)`;
+        input.placeholder = `Screenshot ${i} filename or URL (e.g. ${fileHint})`;
         editorInputs.appendChild(input);
       }
     }
