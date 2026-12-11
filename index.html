@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SA Converter APK Download — Official App Page</title>
+  <meta name="description" content="Download SA Converter APK. View app features, 7 screenshots, and highlights in English." />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #131b33;
+      --card-2: #192444;
+      --text: #eef2ff;
+      --muted: #a5b4fc;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #172554, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px 14px 48px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .app-identity {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex: 1 1 320px;
+    }
+
+    .app-logo {
+      width: 78px;
+      height: 78px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #0284c7, #16a34a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 24px;
+      color: #fff;
+      flex-shrink: 0;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .app-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .app-logo.has-img span {
+      display: none;
+    }
+
+    .app-logo.has-img img {
+      display: block;
+    }
+
+    h1 {
+      font-size: 1.55rem;
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      width: 100%;
+      max-width: 260px;
+    }
+
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--accent-2);
+      color: #052e16;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 13px 18px;
+      border-radius: 12px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-download:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .stat-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .stat-value {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      margin-top: 16px;
+    }
+
+    .section h2 {
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+
+    .points {
+      padding-left: 20px;
+      display: grid;
+      gap: 8px;
+      color: #e2e8f0;
+    }
+
+    .shots-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+    }
+
+    .shot-card {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .shot-placeholder {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.14);
+    }
+
+    .shot-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: none;
+    }
+
+    .shot-card.has-img img {
+      display: block;
+    }
+
+    .shot-card.has-img .shot-placeholder {
+      display: none;
+    }
+
+    .shot-caption {
+      padding: 10px 12px;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      background: rgba(0, 0, 0, 0.22);
+    }
+
+    .edit-box {
+      margin-top: 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: #090e1a;
+      color: #fff;
+      font-size: 0.92rem;
+    }
+
+    .btn-save {
+      background: var(--accent);
+      color: #082f49;
+      font-weight: 700;
+      border: none;
+      padding: 11px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+
+    .note {
+      font-size: 0.82rem;
+      color: #94a3b8;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header / App Hero -->
+    <header class="hero">
+      <div class="app-identity">
+        <div class="app-logo" id="logoBox">
+          <span id="logoFallback">SA</span>
+          <img id="logoImg" alt="SA Converter Logo" />
+        </div>
+        <div>
+          <h1 id="appName">SA Converter</h1>
+          <p class="subtitle" id="appTagline">Fast &amp; Simple Android APK Utility</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a id="downloadBtn" class="btn-download" href="https://drive.google.com" target="_blank" rel="noopener noreferrer">
+          Download APK
+        </a>
+      </div>
+    </header>
+
+    <!-- Page Views & Download Clicks Counter (Browser Local) -->
+    <section class="stats" aria-label="Page statistics">
+      <div class="stat-box">
+        <div class="stat-label">Page Views (This Browser)</div>
+        <div class="stat-value" id="viewCount">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Download Clicks (This Browser)</div>
+        <div class="stat-value" id="downloadCount">0</div>
+      </div>
+    </section>
+
+    <!-- Key Highlights in English -->
+    <section class="section">
+      <h2>Key Highlights (English)</h2>
+      <ul class="points" id="highlightsList">
+        <li><strong>Easy to Use:</strong> Clean and straightforward interface designed for quick everyday use.</li>
+        <li><strong>Lightweight APK:</strong> Built to stay compact and responsive on Android devices.</li>
+        <li><strong>Direct Access:</strong> Quick one-tap download link for convenient installation.</li>
+        <li><strong>Regular Improvements:</strong> Ready to be updated with new features and screenshots anytime.</li>
+      </ul>
+    </section>
+
+    <!-- 7 App Screenshots -->
+    <section class="section">
+      <h2>App Screenshots (7)</h2>
+      <div class="shots-grid" id="shotsGrid"></div>
+    </section>
+
+    <!-- Quick Local Customizer -->
+    <section class="edit-box">
+      <h2>Quick Details Editor</h2>
+      <p class="note">Yahan se aap apne browser mein naam, Google Drive APK link, logo.png aur shot1.jpg se shot7.jpg tak names/URLs check kar sakte hain.</p>
+      <div class="form-grid" id="editorInputs"></div>
+      <button type="button" class="btn-save" id="saveBtn">Save &amp; Apply Changes</button>
+      <p class="note">Note: Ye counter aur edit sirf is browser/device tak mehdood hain. Har visitor ke asli views count karne ke liye backend/analytics service jorni hogi.</p>
+    </section>
+  </div>
+
+  <script>
+    const STORAGE_KEYS = {
+      views: "sa_converter_views_v2",
+      downloads: "sa_converter_downloads_v2",
+      config: "sa_converter_config_v2"
+    };
+
+    const defaultConfig = {
+      appName: "SA Converter",
+      tagline: "Fast & Simple Android APK Utility",
+      downloadUrl: "https://drive.google.com",
+      logoUrl: "logo.png",
+      shots: [
+        "shot1.jpg",
+        "shot2.jpg",
+        "shot3.jpg",
+        "shot4.jpg",
+        "shot5.jpg",
+        "shot6.jpg",
+        "shot7.jpg"
+      ]
+    };
+
+    const shotsGrid = document.getElementById("shotsGrid");
+    const editorInputs = document.getElementById("editorInputs");
+
+    function buildUI() {
+      shotsGrid.innerHTML = "";
+      editorInputs.innerHTML = `
+        <input type="text" id="inputName" placeholder="App Name (e.g. SA Converter)" />
+        <input type="text" id="inputTagline" placeholder="Short Subtitle" />
+        <input type="url" id="inputDownloadUrl" placeholder="Google Drive APK Share Link (https://...)" />
+        <input type="text" id="inputLogoUrl" placeholder="Logo filename or URL (e.g. logo.png)" />
+      `;
+
+      for (let i = 1; i <= 7; i++) {
+        const card = document.createElement("div");
+        card.className = "shot-card";
+        card.id = `shotCard${i}`;
+        card.innerHTML = `
+          <img id="shotImg${i}" alt="Screenshot ${i}" />
+          <div class="shot-placeholder">Screenshot ${i} Preview<br />(shot${i}.jpg)</div>
+          <div class="shot-caption">Screenshot ${i}</div>
+        `;
+        shotsGrid.appendChild(card);
+
+        const input = document.createElement("input");
+        input.type = "text";
+        input.id = `inputShot${i}`;
+        input.placeholder = `Screenshot ${i} filename or URL (e.g. shot${i}.jpg)`;
+        editorInputs.appendChild(input);
+      }
+    }
+
+    function loadConfig() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEYS.config) || "{}");
+        const mergedShots = Array.isArray(saved.shots) && saved.shots.length === 7
+          ? saved.shots
+          : defaultConfig.shots;
+        return { ...defaultConfig, ...saved, shots: mergedShots };
+      } catch {
+        return { ...defaultConfig, shots: [...defaultConfig.shots] };
+      }
+    }
+
+    function applyImage(cardId, imgId, url) {
+      const card = document.getElementById(cardId);
+      const img = document.getElementById(imgId);
+      if (url && url.trim()) {
+        img.src = url.trim();
+        card.classList.add("has-img");
+      } else {
+        img.removeAttribute("src");
+        card.classList.remove("has-img");
+      }
+      img.onerror = () => {
+        card.classList.remove("has-img");
+      };
+    }
+
+    function renderConfig(cfg) {
+      document.getElementById("appName").textContent = cfg.appName || "SA Converter";
+      document.title = (cfg.appName || "SA Converter") + " APK Download";
+      document.getElementById("appTagline").textContent = cfg.tagline || "";
+      document.getElementById("downloadBtn").href = cfg.downloadUrl || "#";
+
+      const logoBox = document.getElementById("logoBox");
+      const logoImg = document.getElementById("logoImg");
+      const logoFallback = document.getElementById("logoFallback");
+      const initials = (cfg.appName || "SA").trim().slice(0, 2).toUpperCase();
+      logoFallback.textContent = initials || "SA";
+
+      if (cfg.logoUrl && cfg.logoUrl.trim()) {
+        logoImg.src = cfg.logoUrl.trim();
+        logoBox.classList.add("has-img");
+        logoImg.onerror = () => {
+          logoBox.classList.remove("has-img");
+        };
+      } else {
+        logoImg.removeAttribute("src");
+        logoBox.classList.remove("has-img");
+      }
+
+      for (let i = 1; i <= 7; i++) {
+        applyImage(`shotCard${i}`, `shotImg${i}`, cfg.shots[i - 1] || "");
+        document.getElementById(`inputShot${i}`).value = cfg.shots[i - 1] || "";
+      }
+
+      document.getElementById("inputName").value = cfg.appName || "";
+      document.getElementById("inputTagline").value = cfg.tagline || "";
+      document.getElementById("inputDownloadUrl").value = cfg.downloadUrl || "";
+      document.getElementById("inputLogoUrl").value = cfg.logoUrl || "";
+    }
+
+    function updateCountersOnLoad() {
+      const currentViews = parseInt(localStorage.getItem(STORAGE_KEYS.views) || "0", 10) + 1;
+      localStorage.setItem(STORAGE_KEYS.views, String(currentViews));
+      document.getElementById("viewCount").textContent = String(currentViews);
+
+      const currentDownloads = parseInt(localStorage.getItem(STORAGE_KEYS.downloads) || "0", 10);
+      document.getElementById("downloadCount").textContent = String(currentDownloads);
+    }
+
+    document.getElementById("downloadBtn").addEventListener("click", () => {
+      const nextCount = parseInt(localStorage.getItem(STORAGE_KEYS.downloads) || "0", 10) + 1;
+      localStorage.setItem(STORAGE_KEYS.downloads, String(nextCount));
+      document.getElementById("downloadCount").textContent = String(nextCount);
+    });
+
+    document.getElementById("saveBtn").addEventListener("click", () => {
+      const shots = [];
+      for (let i = 1; i <= 7; i++) {
+        shots.push(document.getElementById(`inputShot${i}`).value.trim());
+      }
+      const updated = {
+        appName: document.getElementById("inputName").value.trim() || "SA Converter",
+        tagline: document.getElementById("inputTagline").value.trim(),
+        downloadUrl: document.getElementById("inputDownloadUrl").value.trim() || "https://drive.google.com",
+        logoUrl: document.getElementById("inputLogoUrl").value.trim(),
+        shots
+      };
+      localStorage.setItem(STORAGE_KEYS.config, JSON.stringify(updated));
+      renderConfig(updated);
+    });
+
+    buildUI();
+    const initialConfig = loadConfig();
+    renderConfig(initialConfig);
+    updateCountersOnLoad();
+  </script>
+</body>
+</html>
