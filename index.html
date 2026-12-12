@@ -1,481 +1,231 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SA Converter APK Download — Official App Page</title>
-  <meta name="description" content="Download SA Converter APK. View app features, 7 screenshots, and highlights in English." />
-  <style>
-    :root {
-      --bg: #0b1020;
-      --card: #131b33;
-      --card-2: #192444;
-      --text: #eef2ff;
-      --muted: #a5b4fc;
-      --accent: #38bdf8;
-      --accent-2: #22c55e;
-      --border: rgba(255, 255, 255, 0.1);
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
+    <title>SA Convertor - Official APK Download</title>
 
-    body {
-      background: radial-gradient(circle at top, #172554, var(--bg) 60%);
-      color: var(--text);
-      line-height: 1.6;
-      padding: 20px 14px 48px;
-    }
+    <meta name="description" content="Download SA Convertor Android APK. A simple video converter supporting MP4 and 3GP formats.">
 
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-    }
+    <meta name="keywords" content="SA Convertor, SA Convertor APK, Video Converter, MP4, 3GP">
 
-    .hero {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 22px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      align-items: center;
-      justify-content: space-between;
-    }
+    <meta name="author" content="Saqib Ali">
 
-    .app-identity {
-      display: flex;
-      gap: 16px;
-      align-items: center;
-      flex: 1 1 320px;
-    }
+    <meta name="theme-color" content="#101a3a">
 
-    .app-logo {
-      width: 78px;
-      height: 78px;
-      border-radius: 18px;
-      background: linear-gradient(135deg, #0284c7, #16a34a);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 24px;
-      color: #fff;
-      flex-shrink: 0;
-      overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.18);
-    }
+    <link rel="icon" href="images/logo.png">
 
-    .app-logo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: none;
-    }
-
-    .app-logo.has-img span {
-      display: none;
-    }
-
-    .app-logo.has-img img {
-      display: block;
-    }
-
-    h1 {
-      font-size: 1.55rem;
-      line-height: 1.25;
-      margin-bottom: 4px;
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .actions {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      width: 100%;
-      max-width: 260px;
-    }
-
-    .btn-download {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      background: var(--accent-2);
-      color: #052e16;
-      font-weight: 700;
-      text-decoration: none;
-      padding: 13px 18px;
-      border-radius: 12px;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .btn-download:hover {
-      opacity: 0.94;
-      transform: translateY(-1px);
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-top: 16px;
-    }
-
-    .stat-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 16px;
-    }
-
-    .stat-label {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .stat-value {
-      font-size: 1.45rem;
-      font-weight: 800;
-      color: var(--accent);
-      margin-top: 2px;
-    }
-
-    .section {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 20px;
-      margin-top: 16px;
-    }
-
-    .section h2 {
-      font-size: 1.15rem;
-      margin-bottom: 12px;
-      color: #fff;
-    }
-
-    .points {
-      padding-left: 20px;
-      display: grid;
-      gap: 8px;
-      color: #e2e8f0;
-    }
-
-    .shots-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-      gap: 12px;
-    }
-
-    .shot-card {
-      background: var(--card-2);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      min-height: 230px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .shot-placeholder {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.88rem;
-      border-bottom: 1px dashed rgba(255, 255, 255, 0.14);
-    }
-
-    .shot-card img {
-      width: 100%;
-      height: 230px;
-      object-fit: cover;
-      display: none;
-    }
-
-    .shot-card.has-img img {
-      display: block;
-    }
-
-    .shot-card.has-img .shot-placeholder {
-      display: none;
-    }
-
-    .shot-caption {
-      padding: 10px 12px;
-      font-size: 0.85rem;
-      color: #cbd5e1;
-      background: rgba(0, 0, 0, 0.22);
-    }
-
-    .edit-box {
-      margin-top: 16px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 20px;
-    }
-
-    .form-grid {
-      display: grid;
-      gap: 10px;
-      margin-top: 10px;
-    }
-
-    input {
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: 10px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      background: #090e1a;
-      color: #fff;
-      font-size: 0.92rem;
-    }
-
-    .btn-save {
-      background: var(--accent);
-      color: #082f49;
-      font-weight: 700;
-      border: none;
-      padding: 11px 16px;
-      border-radius: 10px;
-      cursor: pointer;
-      margin-top: 6px;
-    }
-
-    .note {
-      font-size: 0.82rem;
-      color: #94a3b8;
-      margin-top: 8px;
-    }
-  </style>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="container">
-    <!-- Header / App Hero -->
-    <header class="hero">
-      <div class="app-identity">
-        <div class="app-logo" id="logoBox">
-          <span id="logoFallback">SA</span>
-          <img id="logoImg" alt="SA Converter Logo" />
-        </div>
-        <div>
-          <h1 id="appName">SA Converter</h1>
-          <p class="subtitle" id="appTagline">Fast &amp; Simple Android APK Utility</p>
-        </div>
-      </div>
 
-      <div class="actions">
-        <a id="downloadBtn" class="btn-download" href="https://drive.google.com/file/d/1oJXbz7VhZ1DUwRHGipL6uvksnl8mO1AT/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">
-          Download APK
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#" class="brand">
+            <img src="images/logo.png" alt="SA Convertor Logo">
+            <span>SA Convertor</span>
         </a>
-      </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#screenshots">Screenshots</a>
+            <a href="#about">About</a>
+        </nav>
     </header>
 
-    <!-- Page Views & Download Clicks Counter (Browser Local) -->
-    <section class="stats" aria-label="Page statistics">
-      <div class="stat-box">
-        <div class="stat-label">Page Views (This Browser)</div>
-        <div class="stat-value" id="viewCount">0</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-label">Download Clicks (This Browser)</div>
-        <div class="stat-value" id="downloadCount">0</div>
-      </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="app-card">
+
+            <div class="app-info">
+                <img src="images/logo.png" alt="SA Convertor App">
+
+                <div>
+                    <h1>SA Convertor</h1>
+                    <p>Fast & Simple Android Video Converter</p>
+                </div>
+            </div>
+
+            <p class="hero-description">
+                Convert your videos easily with SA Convertor.
+                Simple interface, useful settings and convenient
+                video conversion.
+            </p>
+
+            <a href="SA-Convertor.apk" class="download-btn" download>
+                ⬇ Download APK
+            </a>
+
+            <p class="download-note">
+                Android Application • Official Download
+            </p>
+
+        </div>
+
     </section>
 
-    <!-- Key Highlights in English -->
-    <section class="section">
-      <h2>Key Highlights (English)</h2>
-      <ul class="points" id="highlightsList">
-        <li><strong>Easy to Use:</strong> Clean and straightforward interface designed for quick everyday use.</li>
-        <li><strong>Lightweight APK:</strong> Built to stay compact and responsive on Android devices.</li>
-        <li><strong>Direct Access:</strong> Quick one-tap download link for convenient installation.</li>
-        <li><strong>Regular Improvements:</strong> Ready to be updated with new features and screenshots anytime.</li>
-      </ul>
+
+    <!-- APP DETAILS -->
+    <section class="details">
+
+        <div class="detail-card">
+            <h3>App Name</h3>
+            <p>SA Convertor</p>
+        </div>
+
+        <div class="detail-card">
+            <h3>Platform</h3>
+            <p>Android</p>
+        </div>
+
+        <div class="detail-card">
+            <h3>Formats</h3>
+            <p>MP4 & 3GP</p>
+        </div>
+
     </section>
 
-    <!-- 7 App Screenshots -->
-    <section class="section">
-      <h2>App Screenshots (7)</h2>
-      <div class="shots-grid" id="shotsGrid"></div>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+
+        <h2>Key Highlights</h2>
+
+        <div class="feature-card">
+
+            <div class="feature">
+                <h3>Easy to Use</h3>
+                <p>
+                    Clean and straightforward interface
+                    designed for everyday use.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>Video Conversion</h3>
+                <p>
+                    Convert videos into supported
+                    output formats.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>Multiple Videos</h3>
+                <p>
+                    Select multiple videos and manage
+                    them in a conversion queue.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>Custom Settings</h3>
+                <p>
+                    Customize resolution, FPS,
+                    bitrate and audio settings.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>Lightweight APK</h3>
+                <p>
+                    An Android utility designed
+                    for convenient use.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>Regular Improvements</h3>
+                <p>
+                    Future updates can bring
+                    improvements and new features.
+                </p>
+            </div>
+
+        </div>
+
     </section>
 
-    <!-- Quick Local Customizer -->
-    <section class="edit-box">
-      <h2>Quick Details Editor</h2>
-      <p class="note">Yahan se aap apne browser mein naam, Google Drive APK link, logo.png aur screenshots ke names/URLs check kar sakte hain.</p>
-      <div class="form-grid" id="editorInputs"></div>
-      <button type="button" class="btn-save" id="saveBtn">Save &amp; Apply Changes</button>
-      <p class="note">Note: Ye counter aur edit sirf is browser/device tak mehdood hain. Har visitor ke asli views count karne ke liye backend/analytics service jorni hogi.</p>
+
+    <!-- SCREENSHOTS -->
+    <section class="section" id="screenshots">
+
+        <h2>App Screenshots</h2>
+
+        <p class="section-description">
+            Take a look at the SA Convertor application.
+        </p>
+
+        <div class="screenshots">
+
+            <img src="images/short1.jpg" alt="SA Convertor Screenshot 1" loading="lazy">
+
+            <img src="images/short2.jpg" alt="SA Convertor Screenshot 2" loading="lazy">
+
+            <img src="images/short3.jpg" alt="SA Convertor Screenshot 3" loading="lazy">
+
+            <img src="images/short4.jpg" alt="SA Convertor Screenshot 4" loading="lazy">
+
+            <img src="images/short5.jpg" alt="SA Convertor Screenshot 5" loading="lazy">
+
+            <img src="images/short6.jpg" alt="SA Convertor Screenshot 6" loading="lazy">
+
+            <img src="images/short7.jpg" alt="SA Convertor Screenshot 7" loading="lazy">
+
+        </div>
+
     </section>
-  </div>
 
-  <script>
-    const STORAGE_KEYS = {
-      views: "sa_converter_views_v3",
-      downloads: "sa_converter_downloads_v3",
-      config: "sa_converter_config_v3"
-    };
 
-    const defaultConfig = {
-      appName: "SA Converter",
-      tagline: "Fast & Simple Android APK Utility",
-      downloadUrl: "https://drive.google.com/file/d/1oJXbz7VhZ1DUwRHGipL6uvksnl8mO1AT/view?usp=drivesdk",
-      logoUrl: "logo.png",
-      shots: [
-        "short1.jpg",
-        "short2.jpg",
-        "short3.jpg",
-        "shot4.jpg",
-        "short5.jpg",
-        "short6.jpg",
-        "short7.jpg"
-      ]
-    };
+    <!-- ABOUT -->
+    <section class="section" id="about">
 
-    const shotsGrid = document.getElementById("shotsGrid");
-    const editorInputs = document.getElementById("editorInputs");
+        <h2>About SA Convertor</h2>
 
-    function buildUI() {
-      shotsGrid.innerHTML = "";
-      editorInputs.innerHTML = `
-        <input type="text" id="inputName" placeholder="App Name (e.g. SA Converter)" />
-        <input type="text" id="inputTagline" placeholder="Short Subtitle" />
-        <input type="url" id="inputDownloadUrl" placeholder="Google Drive APK Share Link (https://...)" />
-        <input type="text" id="inputLogoUrl" placeholder="Logo filename or URL (e.g. logo.png)" />
-      `;
+        <div class="about-card">
 
-      for (let i = 1; i <= 7; i++) {
-        const fileHint = defaultConfig.shots[i - 1];
-        const card = document.createElement("div");
-        card.className = "shot-card";
-        card.id = `shotCard${i}`;
-        card.innerHTML = `
-          <img id="shotImg${i}" alt="Screenshot ${i}" />
-          <div class="shot-placeholder">Screenshot ${i} Preview<br />(${fileHint})</div>
-          <div class="shot-caption">Screenshot ${i}</div>
-        `;
-        shotsGrid.appendChild(card);
+            <p>
+                SA Convertor is an Android video conversion
+                application developed by Saqib Ali.
+            </p>
 
-        const input = document.createElement("input");
-        input.type = "text";
-        input.id = `inputShot${i}`;
-        input.placeholder = `Screenshot ${i} filename or URL (e.g. ${fileHint})`;
-        editorInputs.appendChild(input);
-      }
-    }
+            <p>
+                Our goal is to provide a simple and
+                convenient video conversion experience.
+            </p>
 
-    function loadConfig() {
-      try {
-        const saved = JSON.parse(localStorage.getItem(STORAGE_KEYS.config) || "{}");
-        const mergedShots = Array.isArray(saved.shots) && saved.shots.length === 7
-          ? saved.shots
-          : defaultConfig.shots;
-        return { ...defaultConfig, ...saved, shots: mergedShots };
-      } catch {
-        return { ...defaultConfig, shots: [...defaultConfig.shots] };
-      }
-    }
+            <h3>Developer</h3>
+            <p>Saqib Ali</p>
 
-    function applyImage(cardId, imgId, url) {
-      const card = document.getElementById(cardId);
-      const img = document.getElementById(imgId);
-      if (url && url.trim()) {
-        img.src = url.trim();
-        card.classList.add("has-img");
-      } else {
-        img.removeAttribute("src");
-        card.classList.remove("has-img");
-      }
-      img.onerror = () => {
-        card.classList.remove("has-img");
-      };
-    }
+        </div>
 
-    function renderConfig(cfg) {
-      document.getElementById("appName").textContent = cfg.appName || "SA Converter";
-      document.title = (cfg.appName || "SA Converter") + " APK Download";
-      document.getElementById("appTagline").textContent = cfg.tagline || "";
-      document.getElementById("downloadBtn").href = cfg.downloadUrl || "#";
+    </section>
 
-      const logoBox = document.getElementById("logoBox");
-      const logoImg = document.getElementById("logoImg");
-      const logoFallback = document.getElementById("logoFallback");
-      const initials = (cfg.appName || "SA").trim().slice(0, 2).toUpperCase();
-      logoFallback.textContent = initials || "SA";
 
-      if (cfg.logoUrl && cfg.logoUrl.trim()) {
-        logoImg.src = cfg.logoUrl.trim();
-        logoBox.classList.add("has-img");
-        logoImg.onerror = () => {
-          logoBox.classList.remove("has-img");
-        };
-      } else {
-        logoImg.removeAttribute("src");
-        logoBox.classList.remove("has-img");
-      }
+    <!-- FOOTER -->
+    <footer>
 
-      for (let i = 1; i <= 7; i++) {
-        applyImage(`shotCard${i}`, `shotImg${i}`, cfg.shots[i - 1] || "");
-        document.getElementById(`inputShot${i}`).value = cfg.shots[i - 1] || "";
-      }
+        <img src="images/logo.png" alt="SA Convertor">
 
-      document.getElementById("inputName").value = cfg.appName || "";
-      document.getElementById("inputTagline").value = cfg.tagline || "";
-      document.getElementById("inputDownloadUrl").value = cfg.downloadUrl || "";
-      document.getElementById("inputLogoUrl").value = cfg.logoUrl || "";
-    }
+        <h3>SA Convertor</h3>
 
-    function updateCountersOnLoad() {
-      const currentViews = parseInt(localStorage.getItem(STORAGE_KEYS.views) || "0", 10) + 1;
-      localStorage.setItem(STORAGE_KEYS.views, String(currentViews));
-      document.getElementById("viewCount").textContent = String(currentViews);
+        <p>Convert • Fast • Easy</p>
 
-      const currentDownloads = parseInt(localStorage.getItem(STORAGE_KEYS.downloads) || "0", 10);
-      document.getElementById("downloadCount").textContent = String(currentDownloads);
-    }
+        <p class="copyright">
+            © 2026 SA Convertor. All Rights Reserved.
+        </p>
 
-    document.getElementById("downloadBtn").addEventListener("click", () => {
-      const nextCount = parseInt(localStorage.getItem(STORAGE_KEYS.downloads) || "0", 10) + 1;
-      localStorage.setItem(STORAGE_KEYS.downloads, String(nextCount));
-      document.getElementById("downloadCount").textContent = String(nextCount);
-    });
+        <p>Developed by Saqib Ali</p>
 
-    document.getElementById("saveBtn").addEventListener("click", () => {
-      const shots = [];
-      for (let i = 1; i <= 7; i++) {
-        shots.push(document.getElementById(`inputShot${i}`).value.trim());
-      }
-      const updated = {
-        appName: document.getElementById("inputName").value.trim() || "SA Converter",
-        tagline: document.getElementById("inputTagline").value.trim(),
-        downloadUrl: document.getElementById("inputDownloadUrl").value.trim() || "https://drive.google.com/file/d/1oJXbz7VhZ1DUwRHGipL6uvksnl8mO1AT/view?usp=drivesdk",
-        logoUrl: document.getElementById("inputLogoUrl").value.trim(),
-        shots
-      };
-      localStorage.setItem(STORAGE_KEYS.config, JSON.stringify(updated));
-      renderConfig(updated);
-    });
+    </footer>
 
-    buildUI();
-    const initialConfig = loadConfig();
-    renderConfig(initialConfig);
-    updateCountersOnLoad();
-  </script>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
